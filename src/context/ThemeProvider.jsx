@@ -18,6 +18,14 @@ export default function ThemeProvider({ children }) {
           mode: darkMode ? "dark" : "light",
           primary: { main: "#1976d2" },
           secondary: { main: "#f50057" },
+          text: {
+            primary: darkMode ? "#ffffff" : "#a67c52", // beige-ish for light mode
+            secondary: darkMode ? "#cfcfcf" : "#8b6b4a",
+          },
+          background: {
+            default: darkMode ? "#121212" : "#fef9f3", // optional lighter beige background
+            paper: darkMode ? "#1d1d1d" : "#fff8f0",
+          },
         },
       }),
     [darkMode]

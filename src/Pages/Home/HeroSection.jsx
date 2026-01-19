@@ -1,6 +1,7 @@
 const HeroSection = () => {
 
-    return (<div>
+    return (
+    <div id="heroSection">
         Hero
     </div>)
 }
