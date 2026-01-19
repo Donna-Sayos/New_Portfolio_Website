@@ -1,11 +1,11 @@
 import React from "react";
 
-const Skills = () => {
+const Testimonials = () => {
     return (
-        <div id="skills">
-            Skills
+        <div id="testimonials">
+            Testimonials
         </div>
     )
 }
 
-export default Skills;
+export default Testimonials;
