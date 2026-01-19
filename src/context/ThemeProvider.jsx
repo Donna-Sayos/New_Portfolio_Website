@@ -1,5 +1,5 @@
 import { useState, createContext, useContext, useMemo } from "react";
-import { ThemeProvider as MuiThemeProvider, createTheme, CssBaseline } from "@mui/material";
+import { ThemeProvider as MuiThemeProvider, createTheme, CssBaseline, GlobalStyles } from "@mui/material";
 
 const ThemeContext = createContext(undefined);
 
@@ -23,8 +23,11 @@ export default function ThemeProvider({ children }) {
             secondary: darkMode ? "#cfcfcf" : "#8b6b4a",
           },
           background: {
-            default: darkMode ? "#979aaa" : "#fef9f3", 
+            default: darkMode ? "#6b7394" : "#fef9f3", 
           },
+        },
+        typography: {
+          fontFamily: `"American Typewriter", serif`,
         },
       }),
     [darkMode]
@@ -34,6 +37,14 @@ export default function ThemeProvider({ children }) {
     <ThemeContext.Provider value={{ darkMode, toggleTheme }}>
       <MuiThemeProvider theme={theme}>
         <CssBaseline />
+        {/* Apply font globally even to plain HTML elements */}
+        <GlobalStyles
+          styles={{
+            body: {
+              fontFamily: `"American Typewriter", serif`,
+            },
+          }}
+        />
         {children}
       </MuiThemeProvider>
     </ThemeContext.Provider>

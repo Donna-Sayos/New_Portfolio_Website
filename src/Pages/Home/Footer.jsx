@@ -1,6 +1,6 @@
 import React from "react";
 
-const Footer = () => {
+const Footer = ({ darkMode }) => {
     return (
         <div className="Footer_root">
             Footer

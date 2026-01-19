@@ -10,13 +10,14 @@ const ThemeToggle = () => {
     <IconButton
       onClick={toggleTheme}
       sx={{
+        marginLeft: "15px",
         width: { xs: 38, sm: 40, md: 42 },
         height: { xs: 38, sm: 40, md: 42 },
         borderRadius: "50%",
         transition: "background-color 0.3s, transform 0.2s",
-        backgroundColor: darkMode ? "#1e2436" : "#ece0d1",
+        backgroundColor: darkMode ? "#1e2436" : "#e2d4c0",
         "&:hover": {
-          backgroundColor: darkMode ? "#2a2f45" : "#e2d4c0",
+          backgroundColor: darkMode ? "#2a2f45" : "#ddcab0",
         },
         "&:active": {
           transform: "scale(0.95)",

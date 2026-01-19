@@ -1,6 +1,6 @@
 import React from "react";
 
-const Portfolio = () => {
+const Portfolio = ({ darkMode }) => {
     return (
         <div id="portfolio">
             Portfolio

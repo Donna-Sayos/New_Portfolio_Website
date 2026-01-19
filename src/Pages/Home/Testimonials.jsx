@@ -1,6 +1,6 @@
 import React from "react";
 
-const Testimonials = () => {
+const Testimonials = ({ darkMode }) => {
     return (
         <div id="testimonials">
             Testimonials

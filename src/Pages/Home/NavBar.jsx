@@ -1,10 +1,10 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, forwardRef } from "react";
 import { Link as ScrollLink } from "react-scroll";
 import { Box, Button } from "@mui/material";
 
 import ThemeToggle from "../../common/ThemeToggle";
+
 import { getNavStyles } from "../styles";
-import { useThemeContext } from "../../context/ThemeProvider";
 
 const sections = [
   { id: "heroSection", label: "Home" },
@@ -14,9 +14,9 @@ const sections = [
   { id: "testimonials", label: "Testimonials" },
 ];
 
-const Navbar = () => {
-  const { darkMode } = useThemeContext();
+const Navbar = forwardRef(({ darkMode }, ref) => {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [activeTab, setActiveTab] = useState("heroSection");
 
   const toggleMenu = () => setMenuOpen((prev) => !prev);
   const closeMenu = () => setMenuOpen(false);
@@ -37,16 +37,12 @@ const Navbar = () => {
   const styles = getNavStyles(darkMode);
 
   return (
-    <Box sx={styles.navbar} className="navbar">
+    <Box ref={ref} sx={styles.navbar} className="navbar">
       <Box className="logo-container">
         <img src="logo192.png" alt="Logo" className="navLogo" style={styles.navLogo} />
       </Box>
 
-      <Box
-        className="hamburger"
-        onClick={toggleMenu}
-        sx={styles.hamburger}
-      >
+      <Box className="hamburger" onClick={toggleMenu} sx={styles.hamburger}>
         <span></span>
         <span></span>
         <span></span>
@@ -72,12 +68,11 @@ const Navbar = () => {
           <li key={id}>
             <ScrollLink
               to={id}
-              spy
               smooth
               offset={-70}
               duration={500}
-              onClick={closeMenu}
-              className="nav-link"
+              onClick={() => setActiveTab(id)} // manual click
+              className={activeTab === id ? "nav-link active" : "nav-link"} 
             >
               {label}
             </ScrollLink>
@@ -94,6 +89,6 @@ const Navbar = () => {
       <ThemeToggle />
     </Box>
   );
-};
+});
 
 export default Navbar;

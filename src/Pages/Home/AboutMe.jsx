@@ -1,6 +1,6 @@
 import React from "react";
 
-const AboutMe = () => {
+const AboutMe = ({ darkMode }) => {
     return (
         <div id="aboutMe">
             About Me
