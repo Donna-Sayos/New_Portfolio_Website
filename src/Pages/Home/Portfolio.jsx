@@ -12,10 +12,10 @@ const Portfolio = ({ darkMode }) => {
       
       {/* Top Titles */}
       <Box className="portfolio_top" sx={styles.portfolio_top}>
-        <Typography className="sub3" sx={styles.sub3}>
+        <Typography className="sub3" variant="h5" sx={styles.sub3}>
           My Recent Work
         </Typography>
-        <Typography className="sub3_" sx={styles.sub3_}>
+        <Typography className="sub3_" variant="h3" sx={styles.sub3_}>
           Portfolio
         </Typography>
       </Box>
@@ -76,6 +76,7 @@ const Portfolio = ({ darkMode }) => {
                   href={github}
                   target="_blank"
                   rel="noreferrer"
+                  sx={styles.portfolio_secondary_btn}
                 >
                   Github
                 </Button>
@@ -85,6 +86,7 @@ const Portfolio = ({ darkMode }) => {
                   href={demo}
                   target="_blank"
                   rel="noreferrer"
+                  sx={styles.portfolio_primary_btn} 
                 >
                   Live Demo
                 </Button>

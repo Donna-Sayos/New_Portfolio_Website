@@ -392,13 +392,12 @@ export const getPortfolioStyles = (darkMode) => ({
   },
 
   sub3: {
-    color: darkMode ? "#cfcf3f" : "#69660E",
+    color: darkMode ? "#90caf9" : "#a9746e",
     fontSize: { xs: "1.1rem", sm: "1.3rem", md: "1.5rem" },
   },
 
   sub3_: {
-    fontSize: { xs: "2.2rem", sm: "2.8rem", md: "3.5rem" },
-    color: darkMode ? "#ffffff" : "var(--color-primary)",
+    fontSize: { xs: "2rem", sm: "3rem" },
   },
 
   portfolio_container: {
@@ -469,4 +468,80 @@ export const getPortfolioStyles = (darkMode) => ({
     gap: "1rem",
     mt: "1rem",
   },
+
+  portfolio_secondary_btn: {
+    backgroundColor: darkMode && "rgba(231, 239, 246, 0.85)",
+  },
+
+  portfolio_primary_btn: {},
 });
+
+export const getTestimonialStyles = (darkMode) => ({
+  testimonials_root: {
+    width: "100%",
+    py: { xs: 8, sm: 12 }, px: { xs: 2, sm: 5 }, 
+    textAlign: "center"
+  },
+
+  top: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    mb: { xs: 4, sm: 6, md: 8 },
+    textAlign: "center",
+  },
+
+  sub4: {
+    color: darkMode ? "#90caf9" : "#a9746e",
+    fontSize: { xs: "1.1rem", sm: "1.3rem", md: "1.5rem" },
+  },
+
+  sub4_: {
+    fontSize: { xs: "2rem", sm: "3rem" },
+  },
+
+  testimonial: {
+    textAlign: "center",
+    fontSize: { xs: "1rem", sm: "1.2rem", md: "1.4rem" },
+    padding: { xs: "1.5rem", sm: "2rem" },
+    userSelect: "none",
+    background: darkMode ? "rgba(255,255,255,0.04)" : "rgba(0,0,0,0.03)",
+    borderRadius: "1.5rem",
+    boxShadow: "0 15px 30px rgba(0,0,0,0.1)",
+    transition: "all 0.3s ease",
+  },
+
+  peer_img: {
+    width: { xs: "8rem", sm: "10rem", md: "12rem", lg: "15rem" },
+    aspectRatio: "1 / 1",
+    overflow: "hidden",
+    borderRadius: "50%",
+    margin: "0 auto 1rem",
+    border: darkMode
+      ? "0.4rem solid rgba(255,255,255,0.2)"
+      : "0.4rem solid rgba(105,102,14,0.4)",
+    transition: "transform 0.3s ease",
+    "&:hover": {
+      transform: "scale(1.1)",
+    },
+  },
+
+  name_social: {
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    gap: "0.75rem",
+    mb: 1,
+  },
+
+  testimonial_text: {
+    color: darkMode ? "#e0d98c" : "#A38B24",
+    fontSize: { xs: "0.95rem", sm: "1.05rem", md: "1.2rem" },
+    lineHeight: { xs: "1.6rem", md: "2rem" },
+    maxHeight: { xs: "260px", md: "400px" },
+    overflowY: "auto",
+    px: { xs: 0, sm: 2 },
+  },
+});
+
+

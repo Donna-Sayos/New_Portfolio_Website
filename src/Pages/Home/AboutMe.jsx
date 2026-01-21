@@ -12,7 +12,7 @@ const AboutMe = ({ darkMode }) => {
     <Box component="section" id="aboutMe" sx={styles.about_root}>
       {/* Top Titles */}
       <Box sx={styles.about_top}>
-        <Typography variant="h6" sx={styles.sub1}>
+        <Typography variant="h5" sx={styles.sub1}>
           Get To Know
         </Typography>
         <Typography variant="h3" sx={styles.sub1_}>
