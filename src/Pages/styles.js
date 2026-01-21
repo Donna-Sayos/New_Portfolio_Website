@@ -45,9 +45,9 @@ export const getNavStyles = (darkMode) => ({
           : "translateY(-2px)",
       },
       "&.active": {
-        color: darkMode ? "#99b9d6" : "#8b5e4c", // similar to hover but slightly stronger / more solid
+        color: darkMode ? "#99b9d6" : "#8b5e4c",
         textShadow: darkMode
-          ? "0 5px 12px rgba(0,0,0,0.9)" // lift effect stronger than hover
+          ? "0 5px 12px rgba(0,0,0,0.9)" 
           : "0 3px 6px rgba(0,0,0,0.5)",
         transform: darkMode ? "translateY(-3px) scale(1.03)" : "translateY(-2px)",
       },
@@ -63,7 +63,7 @@ export const getNavStyles = (darkMode) => ({
   hamburger: {
     display: { xs: "block", md: "none" },
     cursor: "pointer",
-    marginLeft: { xs: "auto", md: 0 }, // pushes it to the right on small screens
+    marginLeft: { xs: "auto", md: 0 },
     "& span": {
       display: "block",
       width: { xs: "20px", sm: "22px", md: "25px" },
@@ -78,7 +78,7 @@ export const getNavStyles = (darkMode) => ({
     marginLeft: "15px",
     display: { xs: "none", md: "inline-block" },
     textDecoration: "none",
-    border: `1px solid ${darkMode ? "#90caf9" : "#a9746e"}`, // earthy brown for light mode
+    border: `1px solid ${darkMode ? "#90caf9" : "#a9746e"}`,
     color: darkMode ? "#90caf9" : "#a9746e",
     padding: { xs: "6px 12px", sm: "7px 14px", md: "8px 16px" },
     borderRadius: "4px",
@@ -86,7 +86,7 @@ export const getNavStyles = (darkMode) => ({
     fontSize: { xs: "12px", sm: "14px", md: "16px" },
     cursor: "pointer",
     "&:hover": {
-        backgroundColor: darkMode ? "#90caf9" : "#8b5e53", // darker earthy hover
+        backgroundColor: darkMode ? "#90caf9" : "#8b5e53",
         color: "#fff",
     },  
  },
@@ -96,7 +96,7 @@ export const getHeroSectionStyles = (darkMode, imgSpin) => ({
   hero_section: { 
     display: "grid", 
     gridTemplateColumns: "repeat(2, 1fr)", 
-    padding: { xs: "0px 10px 80px 10px", sm: "0px 10px 80px 10px", md: "0px 30px 110px 30px" }, 
+    padding: { xs: "0px 10px 80px 10px", sm: "0px 10px 80px 30px", md: "0px 30px 110px 30px" }, 
     alignItems: "center", 
     justifyContent: "space-between", 
     gap: { xs: "0px", sm: "10px", md: "20px" } 
@@ -316,7 +316,7 @@ export const getAboutStyles = (darkMode) => ({
   about_cards_container: {
     display: "grid",
     gridTemplateColumns: { xs: "1fr", sm: "repeat(2, 22rem)" },
-    gap: { xs: "40px", sm: "120px" },
+    gap: { xs: "40px", sm: "40px" },
     justifyContent: "center",
     width: "100%",
     margin: "60px auto",
@@ -408,7 +408,7 @@ export const getPortfolioStyles = (darkMode) => ({
       md: "repeat(2, 1fr)",
       lg: "repeat(3, 1fr)",
     },
-    gap: { xs: "2.5rem", sm: "3rem", md: "3.5rem" },
+    gap: { xs: "2.5rem", sm: "0.5rem", md: "3.5rem" },
     justifyContent: "center",
     alignItems: "stretch",
     mt: { xs: 4, md: 6 },
@@ -446,6 +446,7 @@ export const getPortfolioStyles = (darkMode) => ({
   },
 
   portfolio_h3: {
+    color: darkMode ? "#90caf9" : "#a9746e",
     fontSize: { xs: "1.4rem", sm: "1.6rem", md: "2rem" },
     mt: "1.2rem",
     mb: "1.5rem",
@@ -479,8 +480,9 @@ export const getPortfolioStyles = (darkMode) => ({
 export const getTestimonialStyles = (darkMode) => ({
   testimonials_root: {
     width: "100%",
-    py: { xs: 8, sm: 12 }, px: { xs: 2, sm: 5 }, 
-    textAlign: "center"
+    padding: { xs: "0px 10px 80px 10px", sm: "0px 10px 80px 10px", md: "0px 30px 110px 30px"}, 
+    textAlign: "center",
+    marginBottom: { xs: "100px", sm: "200px", md: "300px", lg: "300px" },
   },
 
   top: {

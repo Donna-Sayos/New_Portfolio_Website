@@ -27,7 +27,7 @@ const Testimonials = ({ darkMode }) => {
       </Box>
 
       {/* Slider */}
-      <Box sx={{ position: "relative", mt: 6 }}>
+      <Box sx={{ position: "relative", mt: 6, height: 400 }}>
         {/* Arrow Buttons */}
         <IconButton
           onClick={handlePrev}
@@ -82,7 +82,7 @@ const Testimonials = ({ darkMode }) => {
               </Box>
 
               <Box className="name_social" sx={styles.name_social}>
-                <Typography variant="h6">{feedback.name}</Typography>
+                <Typography sx={{ color: darkMode ? "#90caf9" : "#a9746e" }} variant="h4">{feedback.name}</Typography>
               </Box>
 
               <Typography sx={styles.testimonial_text}>{feedback.feedback}</Typography>

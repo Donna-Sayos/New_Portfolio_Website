@@ -80,16 +80,18 @@ const Portfolio = ({ darkMode }) => {
                 >
                   Github
                 </Button>
-
-                <Button
-                  variant="contained"
-                  href={demo}
-                  target="_blank"
-                  rel="noreferrer"
-                  sx={styles.portfolio_primary_btn} 
-                >
-                  Live Demo
-                </Button>
+                
+                {index === 0 && (
+                  <Button
+                    variant="contained"
+                    href={demo}
+                    target="_blank"
+                    rel="noreferrer"
+                    sx={styles.portfolio_primary_btn} 
+                  >
+                    Live Demo
+                  </Button>
+                )}
               </Box>
             </Box>
           )
