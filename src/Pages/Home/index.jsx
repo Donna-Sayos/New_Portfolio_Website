@@ -10,7 +10,7 @@ const Home = ({ darkMode, navbarRef}) => {
 
     return (
     <div className="home_root" style={{ display: "flex", flexDirection: "column", gap: "40px", alignItems: "center", justifyContent: "center" }}>
-        <HeroSection navbarRef={navbarRef} /> 
+        <HeroSection darkMode={darkMode} navbarRef={navbarRef} /> 
         <Skills darkMode={darkMode} />
         <AboutMe darkMode={darkMode} />
         <Portfolio darkMode={darkMode} />

@@ -93,13 +93,13 @@ export const getNavStyles = (darkMode) => ({
 });
 
 export const getHeroSectionStyles = (darkMode, imgSpin) => ({
-  hero_section: {
-    display: "grid",
-    gridTemplateColumns: "repeat(2, 1fr)",
-    padding: { xs: "0px 20px 80px", sm: "0px 50px 80px", md: "0px 85px 110px" },
-    alignItems: "center",
-    justifyContent: "space-between",
-    gap: { xs: "20px", md: "32px" }
+  hero_section: { 
+    display: "grid", 
+    gridTemplateColumns: "repeat(2, 1fr)", 
+    padding: { xs: "0px 10px 80px 10px", sm: "0px 10px 80px 10px", md: "0px 30px 110px 30px" }, 
+    alignItems: "center", 
+    justifyContent: "space-between", 
+    gap: { xs: "0px", sm: "10px", md: "20px" } 
   },
 
   hero_section_content_wrapper: {
@@ -108,11 +108,12 @@ export const getHeroSectionStyles = (darkMode, imgSpin) => ({
     alignItems: "flex-start",
     gap: { xs: "20px", md: "32px" },
   },
-
+  
   hero_section_content: {
     display: "flex",
     flexDirection: "column",
     alignItems: "flex-start",
+    gap: { xs: "20px", md: "32px" },
   },
 
   section_title: {
@@ -173,7 +174,6 @@ export const getHeroSectionStyles = (darkMode, imgSpin) => ({
   },
 
   hero_section_img: {
-    width: "100%",
     height: "auto",
     maxWidth: { xs: "200px", sm: "300px", md: "400px" },
     borderRadius: "8px",
@@ -197,6 +197,7 @@ export const getSkillStyles = (darkMode) => ({
     flexDirection: "column",
     alignItems: "center",
     gap: "30px",
+    padding: { xs: "0px 10px 80px 10px", sm: "0px 10px 80px 10px", md: "0px 30px 110px 30px" }, 
   },
 
   skill_titles_wrapper: {
@@ -208,13 +209,15 @@ export const getSkillStyles = (darkMode) => ({
 
   skill_container: {
     display: "grid",
-    gridTemplateRows: "1fr 1fr",
-    gap: { xs: "2rem", sm: "2.5rem", md: "3rem" },
-    justifyContent: "center",
     gridTemplateColumns: { xs: "1fr", sm: "1fr 1fr", md: "1fr 1fr" },
+    gridAutoRows: "auto", // let rows size to content
+    gap: { xs: "10px", sm: "15px", md: "30px" },
+    justifyContent: "center",
   },
 
   skill_card: {
+    margin: "10px auto",
+    minWidth: "213px",
     background: darkMode ? "rgba(255, 255, 255, 0.05)" : "rgba(0,0,0,0.05)",
     backdropFilter: "blur(2px)",
     border: darkMode
@@ -227,7 +230,7 @@ export const getSkillStyles = (darkMode) => ({
       ? "rgba(255, 255, 255, 0.1)"
       : "rgba(0,0,0,0.1)",
     boxShadow: "0 20px 30px rgba(0, 0, 0, 0.1)",
-    padding: { xs: "0.6rem 1rem 1rem", sm: "1.5rem 3rem 1rem", md: "2.4rem 5rem 1rem" },
+    padding: { xs: "1rem", sm: "1.5rem 3rem", md: "2rem 3rem" },
     borderRadius: { xs: "1rem", sm: "1.5rem", md: "2rem" },
     fontSize: { xs: "14px", sm: "18px", md: "20px" },
     transition: "transform 0.3s ease",
@@ -246,7 +249,7 @@ export const getSkillStyles = (darkMode) => ({
 
   skill_content: {
     display: "grid",
-    gridTemplateColumns: { xs: "1fr", sm: "1fr 1fr", md: "1fr 1fr" },
+    gridTemplateColumns: { xs: "1fr", sm: "1fr", md: "1fr 1fr" },
     rowGap: { xs: "0.4rem", sm: "0.8rem", md: "1rem" },
   },
 
@@ -263,7 +266,7 @@ export const getSkillStyles = (darkMode) => ({
   },
 
   sub2: {
-    color: darkMode ? "#cfcf3f" : "#69660E",
+    color: darkMode ? "#90caf9" : "#a9746e",
     fontSize: { xs: "1rem", sm: "1.3rem", md: "1.5rem" },
     textAlign: "center",
     position: "relative",
@@ -272,11 +275,105 @@ export const getSkillStyles = (darkMode) => ({
   },
 
   sub2_: {
-    fontSize: { xs: "1.8rem", sm: "2.5rem", md: "3.5rem" },
+    marginTop: "0.5rem",
+    fontSize: { xs: "2rem", sm: "3rem" },
     textAlign: "center",
     position: "relative",
     top: { xs: "5%", sm: "10%", md: "6%" },
     left: { xs: "0%", sm: "10%", md: "0%" },
+  },
+});
+
+export const getAboutStyles = (darkMode) => ({
+  about_root: {
+    width: "100%", 
+    padding: { xs: "0px 10px 80px 10px", sm: "0px 10px 80px 10px", md: "0px 30px 110px 30px"} 
+  },
+
+  about_container: {
+    display: "grid",
+    gridTemplateRows: "auto auto", // top row for image, bottom row for cards + text
+    gap: { xs: "10px", sm: "20px" },
+    justifyContent: "center",
+    alignItems: "start", 
+  },
+
+  about_me_img: {
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+    justifySelf: "center",
+    margin: "0 auto 30px",
+    width: "100%",
+    height: "auto",
+    maxWidth: { xs: "200px", sm: "300px", md: "400px" },
+    borderRadius: "8px",
+    boxShadow: darkMode
+      ? "0 10px 20px rgba(0,0,0,0.5)"
+      : "0 10px 20px rgba(0,0,0,0.3)",
+  },
+
+  about_cards_container: {
+    display: "grid",
+    gridTemplateColumns: { xs: "1fr", sm: "repeat(2, 22rem)" },
+    gap: { xs: "40px", sm: "120px" },
+    justifyContent: "center",
+    width: "100%",
+    margin: "60px auto",
+  },
+
+  about_top: {
+    display: "flex",
+    justifyContent: "center",
+    flexDirection: "column",
+    textAlign: "center",
+    gap: { xs: "0.5rem", sm: "1rem" },
+    marginBottom: { xs: "1rem", sm: "2rem" },
+  },
+
+  sub1: {
+    color: darkMode ? "#90caf9" : "#a9746e",
+    fontSize: { xs: "1.2rem", sm: "1.5rem" },
+  },
+
+  sub1_: {
+    fontSize: { xs: "2rem", sm: "3rem" },
+  },
+
+  about_card: {
+    background: darkMode ? "rgba(255,255,255,0.05)" : "rgba(0,0,0,0.05)",
+    backdropFilter: "blur(2px)",
+    border: "1px solid rgba(255,255,255,0.2)",
+    boxShadow: "0 20px 30px rgba(0,0,0,0.1)",
+    width: { xs: "100%", sm: "22rem" },
+    height: { xs: "12rem", sm: "14rem" },
+    borderRadius: { xs: "1rem", sm: "1.5rem" },
+    padding: { xs: "1rem", sm: "2rem" },
+    textAlign: "center",
+    transition: "transform 0.3s ease",
+    "&:hover": {
+      transform: "scale(1.05)",
+      cursor: "default",
+    },
+    justifySelf: "center",
+  },
+
+  about_icon: {
+    marginBottom: "0.8rem",
+    fontSize: { xs: 40, sm: 50 },
+    color: darkMode ? "#ffc107" : "#69660E",
+  },
+
+  about_card_h3: {
+    color: darkMode ? "#ffc107" : "#6B3D00",
+  },
+
+  about_content_p: {
+    fontSize: { xs: "1rem", sm: "1.15rem" },
+    lineHeight: { xs: "1.8rem", sm: "2.5rem" },
+    textAlign: "center",
+    marginTop: { xs: "1rem", sm: "2rem" },
+    maxWidth: "950px"
   },
 });
 

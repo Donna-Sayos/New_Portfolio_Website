@@ -24,7 +24,7 @@ const Skills = ({ darkMode }) => {
       {/* Titles */}
       <div className="skill_titles_wrapper" sx={styles.skill_titles_wrapper}>
         <Typography sx={styles.sub2} variant="h5">Skills I Have</Typography>
-        <Typography sx={styles.sub2_} variant="h2">Skills</Typography>
+        <Typography sx={styles.sub2_} variant="h3">Skills</Typography>
       </div>
 
       <Box className="skill-container" sx={styles.skill_container}>

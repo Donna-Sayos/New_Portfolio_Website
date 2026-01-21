@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Box, Button } from "@mui/material";
+import { Box, Button, Typography  } from "@mui/material";
 import { getHeroSectionStyles } from "../styles";
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
 
@@ -24,18 +24,18 @@ const HeroSection = ({ darkMode, navbarRef }) => {
 
     return (
         <Box component="section" id="heroSection" sx={{ ...styles.hero_section, marginTop: `${topMargin}px` }}>
-            <Box sx={styles.hero_section_content_wrapper}>
+            <Box className="hero_section_content_wrapper" sx={styles.hero_section_content_wrapper}>
                 <Box sx={styles.hero_section_content}>
-                    <p sx={styles.section_title}>Hey, I'm Donna</p>
-                    <h1 sx={styles.hero_section_title}>
-                    <span sx={styles.hero_section_title_color}>Full Stack</span> <br /> Developer
-                    </h1>
-                    <p sx={styles.hero_section_description}>
-                    I am a full-stack web developer based in New York with several years of professional
-                    experience building web applications. I am versatile, empathetic, organized, and driven,
-                    always striving to create meaningful, user-friendly solutions. I have a curious mind and
-                    am eager to learn and explore new technologies to continuously grow in the tech industry.
-                    </p>
+                    <Typography sx={styles.section_title} component="p">Hey, I'm Donna</Typography>
+                    <Typography sx={styles.hero_section_title} component="h1">
+                        <Box component="span" sx={styles.hero_section_title_color}>Full Stack Developer</Box>
+                        </Typography>
+                        <Typography sx={styles.hero_section_description} component="p">
+                            I am a full-stack web developer based in New York with several years of professional
+                            experience building web applications. I am versatile, empathetic, organized, and driven,
+                            always striving to create meaningful, user-friendly solutions. I have a curious mind and
+                            am eager to learn and explore new technologies to continuously grow in the tech industry.
+                        </Typography>
                 </Box>
                 <Button
                     variant="contained"
