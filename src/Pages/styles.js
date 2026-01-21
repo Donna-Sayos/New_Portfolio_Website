@@ -377,3 +377,96 @@ export const getAboutStyles = (darkMode) => ({
   },
 });
 
+export const getPortfolioStyles = (darkMode) => ({
+  portfolio_root: {
+    width: "100%", 
+    padding: { xs: "0px 10px 80px 10px", sm: "0px 10px 80px 10px", md: "0px 30px 110px 30px"} 
+  },
+
+  portfolio_top: {
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    mb: { xs: 4, md: 6 },
+    textAlign: "center",
+  },
+
+  sub3: {
+    color: darkMode ? "#cfcf3f" : "#69660E",
+    fontSize: { xs: "1.1rem", sm: "1.3rem", md: "1.5rem" },
+  },
+
+  sub3_: {
+    fontSize: { xs: "2.2rem", sm: "2.8rem", md: "3.5rem" },
+    color: darkMode ? "#ffffff" : "var(--color-primary)",
+  },
+
+  portfolio_container: {
+    display: "grid",
+    gridTemplateColumns: {
+      xs: "1fr",
+      sm: "repeat(2, 1fr)",
+      md: "repeat(2, 1fr)",
+      lg: "repeat(3, 1fr)",
+    },
+    gap: { xs: "2.5rem", sm: "3rem", md: "3.5rem" },
+    justifyContent: "center",
+    alignItems: "stretch",
+    mt: { xs: 4, md: 6 },
+  },
+
+  portfolio_item: {
+    background: darkMode
+      ? "rgba(255,255,255,0.05)"
+      : "rgba(0,0,0,0.05)",
+    border: darkMode
+      ? "1px solid rgba(255,255,255,0.2)"
+      : "1px solid rgba(0,0,0,0.2)",
+    borderRightColor: darkMode
+      ? "rgba(255,255,255,0.1)"
+      : "rgba(0,0,0,0.1)",
+    borderBottomColor: darkMode
+      ? "rgba(255,255,255,0.1)"
+      : "rgba(0,0,0,0.1)",
+    boxShadow: "0 20px 30px rgba(0,0,0,0.1)",
+    borderRadius: { xs: "1.2rem", md: "2rem" },
+    padding: { xs: "1rem", md: "1.2rem" },
+    transition: "transform 0.3s ease",
+    textAlign: "center",
+
+    "&:hover": {
+      transform: "scale(1.05)",
+      cursor: "default",
+    },
+  },
+
+  item_img: {
+    borderRadius: { xs: "1rem", md: "1.5rem" },
+    overflow: "hidden",
+    mb: 2,
+  },
+
+  portfolio_h3: {
+    fontSize: { xs: "1.4rem", sm: "1.6rem", md: "2rem" },
+    mt: "1.2rem",
+    mb: "1.5rem",
+  },
+
+  portfolio_h4: {
+    fontSize: { xs: "1.1rem", md: "1.3rem" },
+    mb: "1.5rem",
+  },
+
+  portfolio_h5: {
+    fontSize: { xs: "0.9rem", md: "1rem" },
+    color: darkMode ? "#cfcf3f" : "#5C5900",
+    mb: "2rem",
+  },
+
+  portfolio_btn: {
+    display: "flex",
+    justifyContent: "center",
+    gap: "1rem",
+    mt: "1rem",
+  },
+});

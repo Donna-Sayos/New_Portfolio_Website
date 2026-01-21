@@ -71,7 +71,10 @@ const Navbar = forwardRef(({ darkMode }, ref) => {
               smooth
               offset={-70}
               duration={500}
-              onClick={() => setActiveTab(id)} // manual click
+              onClick={() => {
+                setActiveTab(id);
+                menuOpen && closeMenu();
+              }} // manual click
               className={activeTab === id ? "nav-link active" : "nav-link"} 
             >
               {label}
