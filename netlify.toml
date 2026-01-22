@@ -1,0 +1,8 @@
+# netlify.toml
+
+[build]
+  publish = "build"       # CRA default build folder
+  command = "npm run build"
+
+[build.environment]
+  SECRETS_SCAN_OMIT_KEYS = "REACT_APP_PUBLIC_KEY,REACT_APP_SERVICE_ID,REACT_APP_TEMPLATE_ID"
