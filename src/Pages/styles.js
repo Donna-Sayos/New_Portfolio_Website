@@ -546,4 +546,91 @@ export const getTestimonialStyles = (darkMode) => ({
   },
 });
 
+export const getContactMeFormStyles = (darkMode) => ({
+  section: {
+    width: "100%",
+    // padding: { xs: "0px 10px 80px 10px", sm: "0px 10px 80px 10px", md: "0px 30px 110px 30px"}, 
+    py: { xs: 8, sm: 10, md: 14 },
+    px: { xs: 2, sm: 4, md: 8 },
+    display: "flex",
+    justifyContent: "center",
+  },
 
+  card: {
+    width: "100%",
+    maxWidth: 900,
+    background: darkMode
+      ? "rgba(255,255,255,0.04)"
+      : "rgba(0,0,0,0.03)",
+    borderRadius: 4,
+    p: { xs: 3, sm: 4, md: 6 },
+    boxShadow: "0 20px 40px rgba(0,0,0,0.12)",
+  },
+
+  header: {
+    textAlign: "center",
+    mb: { xs: 4, sm: 5 },
+  },
+
+  subtitle: {
+    color: darkMode ? "#90caf9" : "#a9746e",
+  },
+
+  title: {
+    fontSize: { xs: "2rem", sm: "3rem" },
+    mb: 2,
+  },
+
+  description: {
+    color: darkMode ? "#ccc" : "#555",
+    maxWidth: 600,
+    mx: "auto",
+    fontSize: { xs: "0.95rem", sm: "1rem" },
+  },
+
+  formGrid: {
+    display: "grid",
+    gridTemplateColumns: { xs: "1fr", sm: "1fr 1fr" },
+    gap: 3,
+  },
+
+  fullWidthField: {
+    mt: 3,
+  },
+
+  checkbox: {
+    mt: 2,
+    color: darkMode ? "#ccc" : "#444",
+  },
+
+  submitWrapper: {
+    mt: 4,
+    textAlign: "center",
+  },
+
+  submitBtn: {
+    marginTop: { xs: "16px", md: "21px" },
+    padding: { xs: "10px 20px", sm: "12px 24px", md: "14px 28px" },
+    fontSize: { xs: "14px", sm: "16px", md: "18px" },
+    fontWeight: 600,
+    textTransform: "none",
+    borderRadius: "6px",
+    backgroundColor: darkMode ? "#90caf9" : "#a9746e",
+    color: darkMode ? "#1a1a2e" : "#ffffff",
+    boxShadow: darkMode
+      ? "0 4px 12px rgba(144, 202, 249, 0.35)"
+      : "0 4px 10px rgba(169, 116, 110, 0.35)",
+    transition: "all 0.25s ease",
+    "&:hover": {
+      backgroundColor: darkMode ? "#64b5f6" : "#8b5e53",
+      boxShadow: darkMode
+        ? "0 6px 18px rgba(144, 202, 249, 0.5)"
+        : "0 6px 16px rgba(139, 94, 83, 0.5)",
+      transform: "translateY(-2px)",
+    },
+    "&:active": {
+      transform: "translateY(0px)",
+      boxShadow: "0 3px 8px rgba(0,0,0,0.25)",
+    },
+  },
+});
