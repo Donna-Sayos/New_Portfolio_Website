@@ -32,7 +32,7 @@ const Navbar = forwardRef(({ darkMode }, ref) => {
   return (
     <Box ref={ref} sx={styles.navbar} className="navbar">
       <Box className="logo-container">
-        <img src="logo192.png" alt="Logo" className="navLogo" style={styles.navLogo} />
+        <img src="favicon-32x32.png" alt="Logo" className="navLogo" style={styles.navLogo} />
       </Box>
 
       <Box className="hamburger" onClick={toggleMenu} sx={styles.hamburger}>
