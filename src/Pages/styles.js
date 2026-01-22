@@ -634,3 +634,62 @@ export const getContactMeFormStyles = (darkMode) => ({
     },
   },
 });
+
+export const getFooterStyles = (darkMode) => ({
+  footer_root: {
+    width: "100%",
+    py: 4,
+    px: { xs: 2, sm: 5, md: 10 },
+    background: darkMode
+      ? "#4c516d"
+      : "rgba(236, 224, 209, 0.95)",
+    color: darkMode ? "#ffffff" : "#5b4636",
+    display: "flex",
+    flexDirection: { xs: "column", sm: "row" },
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 2,
+    textAlign: { xs: "center", sm: "left" },
+  },
+
+  copyright: {
+    fontSize: { xs: "0.9rem", sm: "1rem" },
+    mb: { xs: 2, sm: 0 },
+  },
+
+  sections: {
+    display: "flex",
+    flexDirection: "row",
+    gap: { xs: 1, sm: 3 },
+    flexWrap: "wrap",
+    justifyContent: { xs: "center", sm: "center" },
+  },
+
+  socialIcons: {
+    display: "flex",
+    alignItems: "center",
+    gap: 2,
+    mt: { xs: 2, sm: 0 },
+    "& a": {
+      color: darkMode ? "#0A66C2" : "#0A66C2",
+      transition: "transform 0.2s ease",
+      "&:hover": { transform: "scale(1.2)" },
+    },
+  },
+
+  sectionButtons: {
+    color: darkMode ? "#ffffff" : "#5b4636",
+    "&:hover": {
+        color: darkMode ? "#adcbe3" : "rgba(91, 70, 54, 0.55)",
+        textShadow: darkMode
+          ? "0 4px 10px rgba(0,0,0,0.8)"
+          : "0 2px 5px rgba(0,0,0,0.4)",
+        transform: darkMode
+          ? "translateY(-3px) scale(1.02)"
+          : "translateY(-2px)",
+    },
+    textTransform: "none",
+    fontSize: { xs: "0.9rem", sm: "1rem" },
+    fontWeight: 700
+  }
+});
