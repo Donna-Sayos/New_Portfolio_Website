@@ -37,7 +37,7 @@ const AboutMe = ({ darkMode }) => {
             Industry Experience
           </Typography>
           <Typography variant="body1" sx={styles.about_card_h3}>
-            3-4 year
+            3-4 years
           </Typography>
         </Box>
 
