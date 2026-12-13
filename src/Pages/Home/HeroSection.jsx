@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import { Box, Button, Typography  } from "@mui/material";
 import { getHeroSectionStyles } from "../styles";
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import FileDownloadIcon from '@mui/icons-material/FileDownload';
+import myResume from '../../common/myResume.pdf'
 
 const HeroSection = ({ darkMode, navbarRef }) => {
     const [topMargin, setTopMargin] = useState(80);
@@ -37,18 +39,33 @@ const HeroSection = ({ darkMode, navbarRef }) => {
                             am eager to learn and explore new technologies to continuously grow in the tech industry.
                         </Typography>
                 </Box>
-                <Button
-                    variant="contained"
-                    sx={styles.hero_section_button}
-                    component="a"
-                    href="https://www.linkedin.com/in/dsayos/"
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="Visit my LinkedIn profile"
-                    startIcon={<LinkedInIcon />}
-                >
-                    Get In Touch
-                </Button>
+                
+                <Box sx={{ display: "flex", gap: 2, flexWrap: "wrap" }}>
+                    <Button
+                        variant="contained"
+                        sx={styles.hero_section_button}
+                        component="a"
+                        href="https://www.linkedin.com/in/dsayos/"
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label="Visit my LinkedIn profile"
+                        startIcon={<LinkedInIcon />}
+                    >
+                        Get In Touch
+                    </Button>
+
+                    <Button
+                        variant="outlined"
+                        sx={styles.hero_section_button}
+                        component="a"
+                        href={myResume}
+                        download="Donna_Sayos_Resume.pdf"
+                        aria-label="Download my resume"
+                        startIcon={<FileDownloadIcon />}
+                    >
+                        Resume
+                    </Button>
+                </Box>
             </Box>
             <Box sx={styles.hero_section_img_wrapper}>
                 <Box
